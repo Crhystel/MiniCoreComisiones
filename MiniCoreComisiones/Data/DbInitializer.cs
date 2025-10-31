@@ -22,10 +22,11 @@ namespace MiniCoreComisiones.Data
             // Ventas de ejemplo
             var ventas = new Venta[]
             {
-                new Venta { VendedorId = 1, FechaVenta = DateTime.Parse("2024-06-01"), Monto = 100 },
-                new Venta { VendedorId = 1, FechaVenta = DateTime.Parse("2024-06-15"), Monto = 250 },
-                new Venta { VendedorId = 2, FechaVenta = DateTime.Parse("2024-06-10"), Monto = 300 },
-                new Venta { VendedorId = 3, FechaVenta = DateTime.Parse("2024-06-20"), Monto = 150 }
+                new Venta { VendedorId = 1, FechaVenta = DateTime.Now.AddDays(-30), Monto = 100 },
+                new Venta { VendedorId = 1, FechaVenta = DateTime.Now.AddDays(-15), Monto = 250 },
+                new Venta { VendedorId = 2, FechaVenta = DateTime.Now.AddDays(-20), Monto = 300 },
+                new Venta { VendedorId = 3, FechaVenta = DateTime.Now.AddDays(-10), Monto = 150 },
+                new Venta { VendedorId = 1, FechaVenta = DateTime.Now.AddDays(-5), Monto = 50 }
             };
             context.Ventas.AddRange(ventas);
             context.SaveChanges();
